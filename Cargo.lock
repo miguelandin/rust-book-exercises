@@ -101,11 +101,23 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "63b8176103e19a2643978565ca18b50549f6101881c443590420e4dc998a3c69"
 
 [[package]]
+name = "rectangles"
+version = "0.1.0"
+
+[[package]]
 name = "slices"
 version = "0.1.0"
 
 [[package]]
+name = "structs"
+version = "0.1.0"
+
+[[package]]
 name = "temperature_converter"
+version = "0.1.0"
+
+[[package]]
+name = "tuple_structs"
 version = "0.1.0"
 
 [[package]]
